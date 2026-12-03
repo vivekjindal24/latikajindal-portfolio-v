@@ -7,13 +7,13 @@ export default function NoSQLCourse() {
     <main className="max-w-6xl mx-auto px-6 py-12">
       <section className="pt-8 pb-14">
         <div className="inline-block bg-blue-50 text-blue-700 text-sm font-medium px-3 py-1 rounded-md mb-4">
-          CSE NoSQL Course
+          CS3EL17 · NoSQL Databases
         </div>
         <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
           Learn NoSQL Databases
         </h1>
         <p className="text-xl text-gray-600 mb-8 leading-relaxed max-w-3xl">
-          Unit-wise course presentations covering non-relational data models, distributed systems, scalability, and practical NoSQL database design.
+          Unit-wise course presentations covering NoSQL fundamentals and the CAP theorem, evaluating NoSQL, key-value and document databases, column-oriented and graph databases, and search engines.
         </p>
         <div className="flex gap-4 flex-wrap">
           <Link href={`/courses/nosql/${materials[0].id}`} className="inline-flex items-center gap-2 bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors">

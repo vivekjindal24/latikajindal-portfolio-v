@@ -9,33 +9,36 @@ const courses = [
   {
     id: "nosql",
     title: "NoSQL Databases",
-    subtitle: "NoSQL",
+    subtitle: "CS3EL17",
     description:
-      "Current-semester course platform with unit-wise PPTX materials that students can open and view directly in the browser.",
+      "Course code CS3EL17. Unit-wise slides on NoSQL concepts, evaluation, key-value, document, column-family and graph databases, and search engines, plus the lab manual.",
     icon: Presentation,
     href: "/courses/nosql",
     isDeployed: true,
     features: [
-      "Five unit presentations",
-      "In-browser PPTX viewer",
-      "Original files preserved",
-      "Responsive course access"
+      "Unit I: Introduction to NoSQL",
+      "Unit II: Evaluating NoSQL",
+      "Unit III: Key-Value & Document Databases",
+      "Unit IV: Column-Oriented & Graph Databases",
+      "Unit V: Search Engines & Elasticsearch",
+      "Lab Manual (practicals)"
     ]
   },
   {
     id: "blockchain",
     title: "Blockchain Architecture",
-    subtitle: "Blockchain",
+    subtitle: "OE00016",
     description:
-      "Current-semester course platform with unit-wise PPTX materials that students can open and view directly in the browser.",
+      "Course code OE00016. Unit-wise slides from electronic cash and the history of blockchain to Nakamoto consensus, blockchain networks and financial-sector applications.",
     icon: Presentation,
     href: "/courses/blockchain",
     isDeployed: true,
     features: [
-      "Five unit presentations",
-      "In-browser PPTX viewer",
-      "Original files preserved",
-      "Responsive course access"
+      "Unit I: Blockchain & Electronic Cash",
+      "Unit II: History of Blockchain",
+      "Unit III: Nakamoto Consensus",
+      "Unit IV: Blockchain Network",
+      "Unit V: Applications in Finance"
     ]
   },
 ];
@@ -84,7 +87,7 @@ export default function CoursesSection() {
                         {course.title}
                       </h3>
                       <span className="inline-block px-3 py-1 bg-gold/20 text-gold text-xs font-semibold rounded-full">
-                        Live Course
+                        {course.subtitle} · Live Course
                       </span>
                     </div>
                   </div>

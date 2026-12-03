@@ -23,7 +23,7 @@ const awards = [
     session: "Academic Session 2017–18",
   },
   {
-    title: "MediCaps Best Faculty Award",
+    title: "Medicaps Best Faculty Award",
     session: "2020",
   },
 ];

@@ -7,7 +7,7 @@ export default function BlockchainCourse() {
     <main className="max-w-6xl mx-auto px-6 py-12">
       <section className="pt-8 pb-14">
         <div className="inline-block bg-blue-50 text-blue-700 text-sm font-medium px-3 py-1 rounded-md mb-4">
-          CSE Blockchain Architecture Course
+          OE00016 · Blockchain Architecture
         </div>
         <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
           Learn Blockchain Architecture

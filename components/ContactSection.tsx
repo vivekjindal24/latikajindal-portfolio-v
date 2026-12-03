@@ -66,25 +66,13 @@ export default function ContactSection() {
 
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 bg-gold/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <Mail className="text-gold" size={24} />
-                </div>
-                <div className="flex-1">
-                  <p className="text-sm text-text/70 font-semibold mb-2">Phone</p>
-                  <a href="tel:+919479889242" className="block text-navy hover:text-gold transition-colors font-medium">
-                    +91-94798-89242
-                  </a>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-gold/20 rounded-lg flex items-center justify-center flex-shrink-0">
                   <MapPin className="text-gold" size={24} />
                 </div>
                 <div className="flex-1">
                   <p className="text-sm text-text/70 font-semibold mb-2">Institution</p>
                   <p className="text-navy leading-relaxed font-medium">
                     Department of Computer Science & Engineering<br />
-                    MediCaps University<br />
+                    Medicaps University<br />
                     Indore, India
                   </p>
                 </div>
@@ -129,6 +117,15 @@ export default function ContactSection() {
                 >
                   <FileText size={20} />
                   ORCID
+                </a>
+                <a
+                  href="https://www.scopus.com/authid/detail.uri?authorId=57196074309"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 bg-white text-navy border border-navy/20 rounded-lg hover:border-gold transition-all hover:scale-105 shadow-sm"
+                >
+                  <FileText size={20} />
+                  Scopus
                 </a>
               </div>
             </div>

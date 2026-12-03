@@ -23,7 +23,7 @@ export default function Footer() {
             <p className="text-sm text-white/70 leading-relaxed">
               Associate Professor, Department of Computer Science & Engineering
               <br />
-              MediCaps University, Indore
+              Medicaps University, Indore
             </p>
           </div>
 
@@ -79,8 +79,18 @@ export default function Footer() {
                 <FileText size={18} />
               </a>
               <a
-                href="/Dr_Latika_Jindal_CV.docx"
-                download
+                href="https://www.scopus.com/authid/detail.uri?authorId=57196074309"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Scopus"
+                className="inline-flex items-center gap-2 px-4 h-10 rounded-lg bg-white/10 hover:bg-gold hover:text-navy transition-colors text-sm font-medium"
+              >
+                Scopus
+              </a>
+              <a
+                href="/Dr_Latika_Jindal_CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="Download CV"
                 className="inline-flex items-center gap-2 px-4 h-10 rounded-lg bg-white/10 hover:bg-gold hover:text-navy transition-colors text-sm font-medium"
               >

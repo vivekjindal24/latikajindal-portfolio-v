@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     default: "Dr. Latika Jindal",
     template: "%s | Dr. Latika Jindal",
   },
-  description: "Associate Professor, Computer Science & Engineering at MediCaps University with 11+ years of teaching, research supervision, and institutional leadership.",
-  keywords: "Dr. Latika Jindal, Associate Professor, Computer Science, MediCaps University, Machine Learning, Cyber Security, Research",
+  description: "Associate Professor, Computer Science & Engineering at Medicaps University with 15+ years of teaching, research supervision, and institutional leadership.",
+  keywords: "Dr. Latika Jindal, Associate Professor, Computer Science, Medicaps University, Machine Learning, Cyber Security, Research",
   authors: [{ name: "Dr. Latika Jindal", url: "https://www.drlatikajindal.com" }],
   creator: "Dr. Latika Jindal",
   openGraph: {
     title: "Dr. Latika Jindal",
-    description: "Associate Professor in Computer Science & Engineering at MediCaps University, Indore.",
+    description: "Associate Professor in Computer Science & Engineering at Medicaps University, Indore.",
     type: "website",
     locale: "en_IN",
     url: "https://www.drlatikajindal.com",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "Dr. Latika Jindal",
-    description: "Associate Professor in Computer Science & Engineering at MediCaps University, Indore.",
+    description: "Associate Professor in Computer Science & Engineering at Medicaps University, Indore.",
     images: ["/og-image.png"],
   },
 };

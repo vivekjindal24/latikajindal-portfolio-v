@@ -26,7 +26,7 @@ export default function AboutSection() {
         <div className="grid md:grid-cols-2 gap-12 items-start">
           <div className="space-y-6">
             <p className="text-lg text-text leading-relaxed">
-              I am <strong>Dr. Latika Jindal</strong>, an Associate Professor in the Department of Computer Science & Engineering at <strong>MediCaps University</strong>, Indore. With 11+ years of academic experience, I have taught core CSE courses such as <strong>Data Structures, Algorithms, Database Systems, and Cyber Security</strong> to B.Tech and M.Tech students.
+              I am <strong>Dr. Latika Jindal</strong>, an Associate Professor in the Department of Computer Science & Engineering at <strong>Medicaps University</strong>, Indore. With 15+ years of academic experience, I have taught core CSE courses such as <strong>Data Structures, Algorithms, Database Systems, and Cyber Security</strong>, and currently teach <strong>NoSQL Databases (CS3EL17)</strong> and <strong>Blockchain Architecture (OE00016)</strong>, to B.Tech, M.Tech and BCA students.
             </p>
 
             <p className="text-lg text-text leading-relaxed">
@@ -62,7 +62,7 @@ export default function AboutSection() {
                 </div>
                 <div>
                   <p className="text-sm text-white/60 mb-1">Institution</p>
-                  <p className="font-semibold text-white">MediCaps University, Indore</p>
+                  <p className="font-semibold text-white">Medicaps University, Indore</p>
                 </div>
               </div>
             </motion.div>
@@ -80,9 +80,6 @@ export default function AboutSection() {
                 <h3 className="text-xl font-bold text-navy">Contact</h3>
               </div>
               <div className="space-y-2 ml-1">
-                <a href="tel:+919479889242" className="block text-text hover:text-gold transition-colors font-medium">
-                  +91-94798-89242
-                </a>
                 <a href="mailto:latika.mehrotra@medicaps.ac.in" className="block text-text hover:text-gold transition-colors font-medium">
                   latika.mehrotra@medicaps.ac.in
                 </a>
@@ -107,7 +104,7 @@ export default function AboutSection() {
               <div className="ml-1">
                 <p className="text-text font-medium leading-relaxed">
                   Department of Computer Science & Engineering<br />
-                  MediCaps University<br />
+                  Medicaps University<br />
                   Indore, India
                 </p>
               </div>

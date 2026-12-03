@@ -5,8 +5,8 @@ import { Download, Mail } from "lucide-react";
 import Image from "next/image";
 
 const stats = [
-  { value: "11+", label: "Years in Academia" },
-  { value: "24", label: "Publications" },
+  { value: "15+", label: "Years in Academia" },
+  { value: "23", label: "Publications" },
   { value: "6", label: "Patents" },
   { value: "5", label: "Awards" },
 ];
@@ -85,7 +85,7 @@ export default function HeroSection() {
         >
           Department of Computer Science & Engineering
           <br />
-          MediCaps University, Indore
+          Medicaps University, Indore
         </motion.p>
 
         <motion.p
@@ -94,7 +94,7 @@ export default function HeroSection() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.6 }}
         >
-          &ldquo;Academic leader with 11+ years of teaching, research supervision, and institutional engagement in Computer Science & Engineering.&rdquo;
+          &ldquo;Academic leader with 15+ years of teaching, research supervision, and institutional engagement in Computer Science & Engineering.&rdquo;
         </motion.p>
 
         <motion.div
@@ -102,8 +102,9 @@ export default function HeroSection() {
           className="flex flex-wrap items-center justify-center gap-4"
         >
           <a
-            href="/Dr_Latika_Jindal_CV.docx"
-            download
+            href="/Dr_Latika_Jindal_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-gold text-navy font-semibold rounded-lg hover:bg-gold/90 transition-all hover:scale-105"
           >
             <Download size={20} />

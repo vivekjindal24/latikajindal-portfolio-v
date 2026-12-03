@@ -12,7 +12,8 @@ const publications = [
     journal: "Ingénierie des Systèmes d'Information, vol. 31, no. 4, pp. 1351–1367, Apr. 2026",
     year: "2026",
     doi: "https://doi.org/10.18280/isi.310429",
-    type: "Journal"
+    type: "Journal",
+    scopus: true
   },
   {
     authors: "S. Vaidya and L. Jindal",
@@ -25,10 +26,11 @@ const publications = [
   {
     authors: "L. Jindal, M. Baniya, S. Khan, M. Patidar, and A. Verma",
     title: "Enhanced Hybrid of SVM and GBM with Feature Selection Using Genetic Algorithms (SVM-GBM-GA) for Lung Cancer Prediction",
-    journal: "Data Science and Big Data Analytics, IDBA 2025, Springer, Cham",
+    journal: "Learning and Analytics in Intelligent Systems (Data Science and Big Data Analytics, IDBA 2025), Springer, Cham, 2026",
     year: "2026",
     doi: "https://doi.org/10.1007/978-3-032-05377-0_28",
-    type: "Book Chapter"
+    type: "Book Chapter",
+    scopus: true
   },
   {
     authors: "A. Rai, O. A. Shah, I. A. Khan, M. A. Khan, L. Jindal, and P. Chouhan",
@@ -36,7 +38,8 @@ const publications = [
     journal: "Buletin Ilmiah Sarjana Teknik Elektro, vol. 8, no. 1, pp. 116–128, 2026",
     year: "2026",
     doi: "https://doi.org/10.12928/biste.v8i1.14107",
-    type: "Journal"
+    type: "Journal",
+    scopus: true
   },
   {
     authors: "S. Moghe and L. Jindal",
@@ -44,15 +47,17 @@ const publications = [
     journal: "Journal of Visualized Experiments (JoVE), Jan. 2026",
     year: "2026",
     doi: "https://doi.org/10.3791/69411",
-    type: "Journal"
+    type: "Journal",
+    scopus: true
   },
   {
     authors: "S. Moghe and L. Jindal",
     title: "Convo-Neur-Net: Allopathic Treatment v/s Ayurvedic Healing Practices: Their Role in Assessing Tibia and Femur Integrity",
-    journal: "Springer Book Chapter, ISBN: 978-3-032-02949-2, 2025",
-    year: "2025",
+    journal: "Lecture Notes in Networks and Systems, Springer, 2026 (ISBN 978-3-032-02949-2)",
+    year: "2026",
     doi: "https://doi.org/10.1007/978-3-032-02949-2_7",
-    type: "Book Chapter"
+    type: "Book Chapter",
+    scopus: true
   },
   {
     authors: "S. Modh and L. Jindal",
@@ -76,15 +81,17 @@ const publications = [
     journal: "Ingénierie Des Systèmes D’Information, vol. 30, no. 4, pp. 1067–1076, 2025",
     year: "2025",
     doi: "https://doi.org/10.18280/isi.300422",
-    type: "Journal"
+    type: "Journal",
+    scopus: true
   },
   {
     authors: "V. Jindal, L. Jindal, K. C. Bandhu, and R. Litoriya",
     title: "Automating Cricket Scorecards with Deep Neural Network: A Next-Generation Approach",
-    journal: "Proc. Parul University International Conference on Engineering and Technology (PiCET 2025), Vadodara, India, pp. 1587–1594",
+    journal: "IET Conference Proceedings, vol. 2025, no. 7 (PiCET 2025, Parul University, Vadodara, India), pp. 1587–1594",
     year: "2025",
     doi: "https://doi.org/10.1049/icp.2025.1671",
-    type: "Conference"
+    type: "Conference",
+    scopus: true
   },
   {
     authors: "L. Jindal, A. Sharma, K. D. V. Prasad, R. Rivera, and A. D. Karimovna",
@@ -92,23 +99,26 @@ const publications = [
     journal: "Healthcare Analytics, vol. 4, p. 100215, 2023",
     year: "2023",
     doi: "https://doi.org/10.1016/j.health.2023.100215",
-    type: "Journal"
+    type: "Journal",
+    scopus: true
   },
   {
     authors: "L. Jindal, N. V. Doohan, S. Vaidya, H. Patel, and A. Deo",
     title: "Deep Learning-Based Heat Optimization Techniques for Forecasting Indoor Temperature Changes",
-    journal: "Spatial Information Research, 2023",
-    year: "2023",
+    journal: "Spatial Information Research, 2024",
+    year: "2024",
     doi: "https://doi.org/10.1007/s41324-023-00546-w",
-    type: "Journal"
+    type: "Journal",
+    scopus: true
   },
   {
     authors: "K. Shukla, A. Kollu, P. Panwar, L. Jindal, I. Keshta, and R. R. Maaliw",
     title: "Energy-Efficient Resource Allocation over Wireless Communication Systems through Deep Reinforcement Learning",
-    journal: "International Journal of Communication Systems, 2023",
-    year: "2023",
+    journal: "International Journal of Communication Systems, 2025",
+    year: "2025",
     doi: "https://doi.org/10.1002/dac.5589",
-    type: "Journal"
+    type: "Journal",
+    scopus: true
   },
   {
     authors: "L. Jindal, H. Kumar, Y. Aoudni, G. G. R. Ortiz, S. Miah, and R. Tripathi",
@@ -124,7 +134,8 @@ const publications = [
     journal: "Journal of Intelligent & Fuzzy Systems, 2024",
     year: "2024",
     doi: "https://doi.org/10.3233/JIFS-235893",
-    type: "Journal"
+    type: "Journal",
+    scopus: true
   },
   {
     authors: "N. K. Singh, S. Agal, T. R. Gadekallu, M. Shabaz, I. Keshta, L. Jindal, M. Soni, H. Byeon, and P. P. Singh",
@@ -132,39 +143,35 @@ const publications = [
     journal: "IEEE Transactions on Computational Social Systems, 2024",
     year: "2024",
     doi: "https://doi.org/10.1109/TCSS.2023.3347664",
-    type: "Journal"
-  },
-  {
-    authors: "L. Jindal, S. Kumar, C. Kaushal, M. Bhende, A. Thakare, and M. Shabaz",
-    title: "Aspect-Based Sentiment Analysis Employing Linguistics Content over Social Media for Web of Things",
-    journal: "IET Communications, Nov. 2022",
-    year: "2022",
-    doi: "https://doi.org/10.1049/cmu2.12538",
-    type: "Journal"
+    type: "Journal",
+    scopus: true
   },
   {
     authors: "L. Mehrotra, P. S. Saxena, and N. V. Doohan",
     title: "A Data Classification Model: For Effective Classification of Intrusion in an Intrusion Detection System Based on Decision Tree Learning Algorithm",
-    journal: "Lecture Notes in Networks and Systems, vol. 9, Springer, Singapore, Nov. 2017",
-    year: "2017",
+    journal: "Lecture Notes in Networks and Systems, vol. 9, Springer, Singapore, 2018",
+    year: "2018",
     doi: "https://doi.org/10.1007/978-981-10-3932-4_7",
-    type: "Book Chapter"
+    type: "Book Chapter",
+    scopus: true
   },
   {
     authors: "L. Mehrotra, P. S. Saxena, and N. V. Doohan",
     title: "Implementation of Modified ID3 Algorithm",
-    journal: "Lecture Notes in Networks and Systems, vol. 9, Springer, Singapore, Nov. 2017",
-    year: "2017",
+    journal: "Lecture Notes in Networks and Systems, vol. 9, Springer, Singapore, 2018",
+    year: "2018",
     doi: "https://doi.org/10.1007/978-981-10-3932-4_6",
-    type: "Book Chapter"
+    type: "Book Chapter",
+    scopus: true
   },
   {
     authors: "L. Mehrotra and P. S. Saxena",
     title: "An Assessment Report on Statistics-Based and Signature-Based Intrusion Detection Techniques",
-    journal: "Advances in Intelligent Systems and Computing, vol. 625, Springer, Singapore, Oct. 2017",
-    year: "2017",
+    journal: "Advances in Intelligent Systems and Computing, vol. 625, Springer, Singapore, 2018",
+    year: "2018",
     doi: "https://doi.org/10.1007/978-981-10-5508-9_31",
-    type: "Book Chapter"
+    type: "Book Chapter",
+    scopus: true
   },
   {
     authors: "N. S. Holkar and L. Mehrotra",
@@ -225,7 +232,18 @@ export default function PublicationsSection() {
           Research Publications
         </h2>
         <div className="w-24 h-1 bg-gold mx-auto mb-4" />
-        <p className="text-center text-lg text-text/70 mb-12">Publications from international journals, conferences, and book chapters</p>
+        <p className="text-center text-lg text-text/70 mb-3">Publications from international journals, conferences, and book chapters</p>
+        <p className="text-center text-sm text-text/60 mb-12">
+          Scopus: 55 citations · h-index 4 (as of Dec 2026) ·{" "}
+          <a
+            href="https://www.scopus.com/authid/detail.uri?authorId=57196074309"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gold font-semibold hover:underline"
+          >
+            View Scopus profile
+          </a>
+        </p>
 
         <div className="max-w-6xl mx-auto space-y-12">
           {visibleGroups.map((year) => (
@@ -266,6 +284,11 @@ export default function PublicationsSection() {
                             <span className="text-xs px-3 py-1 bg-gold/20 text-navy font-semibold rounded">
                               {pub.type}
                             </span>
+                            {"scopus" in pub && pub.scopus && (
+                              <span className="text-xs px-3 py-1 bg-navy text-white font-semibold rounded">
+                                Scopus
+                              </span>
+                            )}
                             {pub.doi && (
                               <a
                                 href={pub.doi}
